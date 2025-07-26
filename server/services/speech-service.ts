@@ -60,7 +60,7 @@ export async function transcribeWithAssemblyAI(audioBuffer: Buffer): Promise<Spe
     };
   } catch (error) {
     console.error('AssemblyAI transcription error:', error);
-    throw new Error(`Speech transcription failed: ${error.message}`);
+    throw new Error(`Speech transcription failed: ${error instanceof Error ? error.message : 'Unknown error'}`);
   }
 }
 
@@ -128,7 +128,7 @@ export async function transcribeWithGladia(audioBuffer: Buffer): Promise<SpeechT
     };
   } catch (error) {
     console.error('Gladia transcription error:', error);
-    throw new Error(`Speech transcription failed: ${error.message}`);
+    throw new Error(`Speech transcription failed: ${error instanceof Error ? error.message : 'Unknown error'}`);
   }
 }
 
@@ -138,13 +138,13 @@ export async function transcribeAudio(audioBuffer: Buffer): Promise<SpeechToText
     // Try AssemblyAI first
     return await transcribeWithAssemblyAI(audioBuffer);
   } catch (error) {
-    console.log('AssemblyAI failed, trying Gladia fallback:', error.message);
+    console.log('AssemblyAI failed, trying Gladia fallback:', error instanceof Error ? error.message : 'Unknown error');
     
     try {
       // Fall back to Gladia
       return await transcribeWithGladia(audioBuffer);
     } catch (gladiaError) {
-      console.error('Both speech services failed:', gladiaError.message);
+      console.error('Both speech services failed:', gladiaError instanceof Error ? gladiaError.message : 'Unknown error');
       throw new Error('Speech recognition unavailable');
     }
   }
