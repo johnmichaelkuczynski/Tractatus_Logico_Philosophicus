@@ -1,15 +1,18 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on "Why Was Socrates Executed? And Other Essays" content
+// Create a table of contents based on Tractatus Logico-Philosophicus structure
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    { id: "why-socrates-executed", title: "Why was Socrates executed?", level: 0 },
-    { id: "platos-cave-allegory", title: "The Meaning of Plato's Cave Allegory", level: 0 },
-    { id: "platos-theory-forms", title: "A One Page Proof of Plato's Theory of Forms", level: 0 },
-    { id: "platos-republic-pol-pot", title: "Plato's Republic as Pol Potist Bureaucracy", level: 0 },
-    { id: "political-basis-epistemology", title: "The Political Basis of Plato's Epistemological Views", level: 0 },
-    { id: "philosophy-as-psychopathology", title: "Philosophy as Psychopathology", level: 0 }
+    { id: "introduction", title: "Introduction by Bertrand Russell", level: 0 },
+    { id: "preface", title: "Preface by Wittgenstein", level: 0 },
+    { id: "proposition-1", title: "1. The World as Totality of Facts", level: 0 },
+    { id: "proposition-2", title: "2. What is the Case", level: 0 },
+    { id: "proposition-3", title: "3. Logical Pictures of Facts", level: 0 },
+    { id: "proposition-4", title: "4. Propositions as Pictures of Reality", level: 0 },
+    { id: "proposition-5", title: "5. Truth-Functions of Elementary Propositions", level: 0 },
+    { id: "proposition-6", title: "6. General Form of Truth-Functions", level: 0 },
+    { id: "proposition-7", title: "7. Whereof One Cannot Speak", level: 0 }
   ];
   
   return tableOfContents;

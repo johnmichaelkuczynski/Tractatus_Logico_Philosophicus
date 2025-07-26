@@ -1,134 +1,177 @@
-interface BookSection {
+export interface BookSection {
   id: string;
   title: string;
   content: string;
 }
 
-interface BookContent {
+export interface BookContent {
   title: string;
   author: string;
   sections: BookSection[];
 }
 
 export const bookContent: BookContent = {
-  title: "Why Was Socrates Executed? And Other Essays",
-  author: "J.-M. Kuczynski",
+  title: "Tractatus Logico-Philosophicus",
+  author: "Ludwig Wittgenstein",
   sections: [
     {
-      id: "why-socrates-executed",
-      title: "Why was Socrates executed?",
-      content: `WHY WAS SOCRATES EXECUTED?
+      id: "introduction",
+      title: "Introduction by Bertrand Russell",
+      content: `MR WITTGENSTEIN'S Tractatus Logico-Philosophicus, whether or not it prove to give the ultimate truth on the matters with which it deals, certainly deserves, by its breadth and scope and profundity, to be considered an important event in the philosophical world. Starting from the principles of Symbolism and the relations which are necessary between words and things in any language, it applies the result of this inquiry to various departments of traditional philosophy, showing in each case how traditional philosophy and traditional solutions arise out of ignorance of the principles of Symbolism and out of misuse of language.
 
-Why was Socrates executed? 
+The logical structure of propositions and the nature of logical inference are first dealt with. Thence we pass successively to Theory of Knowledge, Principles of Physics, Ethics, and finally the Mystical (das Mystische).
 
-Here is the standard response.
-
-"Socrates tried to red pill his fellow Athenians. They didn't want to be red pilled. So they executed him."
-
-That is not the reason. It is the opposite of the real reason. The real reason is the reason his executioners gave. The real reason is that Socrates tried to blue pill his fellow Athenians with confusing and irrelevant sophistries; and rather than waste time and effort trying to combat those sophistries on their own terms, they executed him.
-
-During the period in question, Athens was involved in a bitter civil war. In the context of a war, especially when the war in question is a civil war, all confusing discussions relating to politics must be assumed to be what the Soviets referred to as 'agit-prop'---propaganda designed to confuse and agitate. Socrates caused Athenians to question their pre-existing moral beliefs, which undermined their patriotism at a time when Athens most needed it. It may well be that Socrates' criticisms of those beliefs were valid. But Socrates, so it appears, was not on trial for speaking falsely but for being disruptive; and he very much seems to have been guilty of that charge, with the consequence that he weakened political resolve precisely when it was most needed.
-
-Obviously, truth is in general to be preferred to fiction. But truths taken out of context, or made available to people who don't know how to put them into context, can be as damaging as falsehoods and are likely to lead to confusion, which in turn is likely to lead to acceptance of falsehoods.
-
-As a philosopher, Socrates was obviously head and shoulders above his peers, but the day-to-day functioning of a society requires that some positions be uncritically accepted; and Socrates appears to have targeted those acceptances, with disastrous consequences for Athens, this being the real reason that he was executed.`
+In order to understand Mr Wittgenstein's book, it is necessary to realize what is the problem with which he is concerned. In the part of his theory which deals with Symbolism he is concerned with the conditions which would have to be fulfilled by a logically perfect language.`
     },
     {
-      id: "platos-cave-allegory",
-      title: "The Meaning of Plato's Cave Allegory",
-      content: `THE MEANING OF PLATO'S CAVE ALLEGORY 
+      id: "preface",
+      title: "Preface",
+      content: `This book will perhaps only be understood by those who have themselves already thought the thoughts which are expressed in it—or similar thoughts. It is therefore not a text-book. Its object would be attained if there were one person who read it with understanding and to whom it afforded pleasure.
 
-There are two ways to understand the Allegory of the Cave. On the one hand, it can be seen as putting forth a hypothesis concerning the structure of reality. On the other hand, it can be interpreted as an attempt to 'red pill' people about the structure of society.
+The book deals with the problems of philosophy and shows, as I believe, that the method of formulating these problems rests on the misunderstanding of the logic of our language. Its whole meaning could be summed up somewhat as follows: What can be said at all can be said clearly; and whereof one cannot speak thereof one must be silent.
 
-Taken the first way, the Allegory of the Cave is saying that, although our senses give us raw data, intellect is needed to model this data appropriately and therefore to see the true structure of reality. Thus taken, this allegory has no political or social overtones and is merely a point about how the world is structured (it consist of visible phenomena governed by underlying and therefore invisible laws), along with an epistemological corollary (in order to understand the world, it is not enough to observe it: we must also interpret those observations, and the intellect is therefore at least as much a source of knowledge as our senses).
-
-Taken the second way, this allegory seems to be saying that members of society live propaganda-based lies. In this particular context, Plato does not tell us much about the nature of those lies. Indeed, it is not entirely clear that he is in fact discussing society. But his repeated use of terms like 'prisoner', 'shackles', and 'blinded' suggests as much. Other passages in the Republic make it clear that Plato was deeply distrustful of every stratum of society. He distrusted non-rulers, thinking them little more than animals; and he also distrusted rulers, mainly because, it seems, he himself was one and therefore knew firsthand how untrustworthy they could be.`
+The book will, therefore, draw a limit to thinking, or rather—not to thinking, but to the expression of thoughts; for, in order to draw a limit to thinking we should have to be able to think both sides of this limit (we should therefore have to be able to think what cannot be thought).`
     },
     {
-      id: "platos-theory-forms",
-      title: "A One Page Proof of Plato's Theory of Forms",
-      content: `A ONE PAGE PROOF OF PLATO'S THEORY OF FORMS 
+      id: "proposition-1",
+      title: "1. The World as Totality of Facts",
+      content: `1 The world is everything that is the case.
 
-Anything that exists in space-time is but an instance of something that does not so exist. This is the essence of Plato's Theory of Forms. Consider some spherical object---a ball of some kind. (For expository reasons, suppose this object to be perfectly spherical.) This object, being spherical, is an 'instance' of the property--or, as Plato would say, the 'form'--of sphericity. Of course, this object is also an instance of innumerably many other properties (or 'forms'). Supposing that its mass is n, it is an instance of the property of having mass n; and supposing that its molecular structure is xyz, it is an instance of the property of having molecular structure xyz.
+1.1 The world is the totality of facts, not of things.
 
-Plato's theory of forms is correct. The supposition that properties exist is necessary to validate even the most rudimentary inferences. Consider the inference from 'John and Bill are both tall' to 'there is something that John and Bill have in common.' This inference obviously goes through, and it presupposes the existence of a property (namely, tallness), since the term 'something' in the second statement is obviously shorthand for 'some property.'
+1.11 The world is determined by the facts, and by these being all the facts.
 
-Attempts have been made to replace statements about properties with statements about their instances, but such attempts inevitably fail. The statement 'one can have most of the properties of a great businessman without being a great businessman' cannot be translated into a statement that does not presuppose the existence of properties.
+1.12 For the totality of facts determines both what is the case, and also all that is not the case.
 
-As for the idea that properties are identical with or composed of their instances, that too is a non-starter. For example, some have tried to identify the property of being a rock with a 'scattered object' consisting of all rocks. But this move fails, since even though that 'scattered object' is always undergoing changes (in, for example, the the location of its outer boundary), the property of being a rock does not undergo corresponding changes, which would not be possible if that property were identical with that object.
+1.13 The facts in logical space are the world.
 
-Analogous reasoning refutes any attempt to identify any property with any spatiotemporal entity.
+1.2 The world divides into facts.
 
-Plato himself mischaracterized his own theory, by assuming that properties must in some way or other 'resemble' their own instances. And, of course, if it is assumed that instances of properties must resemble property-instances, then various paradoxes will arise, including the Paradoxes discussed by Plato himself in his dialogue the Parmenides. But the very essence of Plato's theory is that properties, being non-spatiotemporal, do not relate to their instances in the way in which spatiotemporal entities relate to other spatiotemporal entities: they do not resemble them, they are not composed of them, and they do not causally interact.
-
-To say that properties exist is simply to say that there are 'ways' things can be: being round is a way that a thing can be, and so is being green or red or male or female. Ways things can be are not spatiotemporal. A way that something can be is simply a possibility as to how it can be, and such a possibility obviously isn't a constituent of space-time, even if the object in question is. So Plato's Theory of Forms is a demonstrably correct one.
-
-Indeed, it is as much a truism as the assertion that a possibility as to how something can be is not a spatiotemporal entity.`
+1.21 Any one can either be the case or not be the case, and everything else remain the same.`
     },
     {
-      id: "platos-republic-pol-pot",
-      title: "Plato's Republic as Pol Potist Bureaucracy",
-      content: `PLATO'S REPUBLIC AS POL POTIST BUREAUCRACY 
+      id: "proposition-2",
+      title: "2. What is the Case",
+      content: `2 What is the case, the fact, is the existence of atomic facts.
 
-For Plato, justice is identical with people staying in their 'rightful place.' ("To do one's own business", Plato writes, "is justice.") Plato has a very narrow and hierarchical conception of what a person's 'rightful place' is. He believes that a person's social position should be determined by his 'nature.' He further believes that one's 'nature' cannot in any relevant respects change. "You are," Plato writes, "all of you in this community, brothers. But when god fashioned you, he added gold in the composition of those of you who are qualified to be Rulers (which is why your prestige is greatest); he put silver in the Auxiliaries, and iron and bronze in the farmers and other workers."
+2.01 An atomic fact is a combination of objects (entities, things).
 
-A corollary is that, for Plato, social strata should be rigidly defined, it being necessary that the barriers between them be virtually impenetrable. "If the non-ruling classes follow these rules," Plato writes, "they will be safe themselves and the saviors of the city; but whenever they come to possess lands, and houses, and money of their own, they will be householders and cultivators instead of guardians, and will become hostile masters of their fellow-citizens rather than their allies."
+2.011 It is essential to a thing that it can be a constituent part of an atomic fact.
 
-Further, Plato doesn't acknowledge the legitimacy of a person's private life. For him, the entirety of a person's life should be subordinate to the interests of the state. For example, marriages should be arranged. "We must arrange for marriage," Plato writes, "and make it as sacred an affair as we can. And a sacred marriage is one that produces the most beneficial results."
+2.012 In logic nothing is accidental: if a thing can occur in an atomic fact the possibility of that atomic fact must already be prejudged in the thing.
 
-And people must never marry or reproduce with people outside of their social classes. "Guardians," writes Plato, "must mate the best of our men with the best of our women as often as possible, and the inferior men with the inferior women as seldom as possible, and bring up only the offspring of the best."
+2.013 Each thing is, as it were, in a space of possible atomic facts. I can think of this space as empty, but not of the thing without the space.
 
-In Plato's 'ideal republic', life is so micromanaged by the state that there is practically no such thing as private life. Every aspect of each citizen's life must be in alignment with the interests of the state, and existence is completely collectivized. "Our men and women should be forbidden by law to live together in separate households," Plato writes, "and all the women should be common to all the men; similarly, children should be held in common, and no parent should know its child, or child its parent." Elsewhere Plato writes that: "They shall have no private property beyond the barest essentials. Second, none of them shall possess a dwelling-house or storehouse to which all have not the right of entry. Next, their food shall be provided by the other citizens as an agreed wage for the duties they perform..."
+2.014 Objects contain the possibility of all states of affairs.
 
-Plato correctly states that such a rigidly hierarchical social arrangement cannot be sustained unless the masses are kept ignorant and constantly lied to. "And no one but the rulers," writes Plato, "must know what is happening, if we are to avoid dissension in our Guardian herd."
+2.015 The possibility of its occurrence in atomic facts is the form of the object.
 
-So with respect to the question "To what extent does justice, in Plato's view, depend upon the state lying to the citizenry?", the answer is: Completely. Indeed, it depends on the state's keeping its citizens ignorant and also in the resulting gaps in their knowledge being filled in with carefully constructed propaganda. Plato himself clearly states that the state must constantly subject its own citizenry to propaganda (pro-state lies) if the state is to remain intact and unified, it being Plato's contention that nothing is more important than unity and intactness of the state. "Is there anything worse for a state," Plato asks, "than being split and fragmented, or anything better than cohesion and unity?"
+2.02 The object is simple.
 
-Plato distinguishes between harmless and harmful state lies, claiming that the state has a duty to propagate the first and an equal duty to refrain from propagating the second. But is this distinction tenable?
-
-No. The lies that, in Plato's view, the state should require its citizens to accept are ones that the state must tell if it is to continue to enforce Plato's conception of justice. According to that conception of justice, people do not have the right to listen to the kind of music they enjoy or marry the people they love or indeed do much of anything that they personally would like to do. Since such a restrictive conception of justice is false and evil, any lies that are told to uphold it are ipso facto evil, and there is therefore no principled distinction between good and evil lies in relation to such a conception.
-
-Of course, the answer to this question is tautologously 'yes' if one accepts Plato's conception of 'justice.' But this matters little, since, according to this conception, nobody is entitled to any freedoms of any kind, which means that it is evil and false.`
+2.021 Objects form the substance of the world. Therefore they cannot be compound.`
     },
     {
-      id: "political-basis-epistemology",
-      title: "The Political Basis of Plato's Epistemological Views",
-      content: `THE POLITICAL BASIS OF PLATO'S EPISTEMOLOGICAL VIEWS 
+      id: "proposition-3",
+      title: "3. Logical Pictures of Facts",
+      content: `3 The logical picture of a fact is a thought.
 
-Plato's epistemological views are to be understood in psychoanalytic or, alternately, sociological terms; and to a much lesser extent, the same is true of Descartes' epistemological views. Exactly how these points are to be generalized is unclear, but it is clear that they do in fact generalize.
+3.001 "An atomic fact is thinkable"—means: we can imagine it.
 
-When Plato was writing, Athens was being wrenched apart by Civil War, and various passages in The Republic make it clear that Plato was profoundly worried: worried for his personal welfare and, to a lesser extent, for Athenian civilization. In that book, Plato, speaking through Socrates, makes it very clear that he self-identifies as an aristocrat and also that he very much wants to prevent existing class-distinctions from being disrupted. The Republic is supposedly an attempt to answer the question 'what is justice?', but it's really an attempt to design an utterly stable, hierarchy-based society, in which aristocrats are given their due and will not be ejected from power by the rabble. What is striking about the Republic is the degree of detail relating to class-distinctions, specifically to the designing and justifying of rules that severely limit interactions between classes: all done under the pretext of trying to design a 'just' society, the actual objective being to curb the dogs of revolution.
+3.01 The totality of true thoughts is a picture of the world.
 
-This is reflected in the particularly extreme form of rationalism embodied in Plato's epistemological views. According to Plato, what our senses disclose to us is not real. What we observe (in other words, what we see, touch, feel, and so on) consists of 'shadows', as he puts it, and the realities that cast those shadows can be known only through pure thought.
+3.02 The thought contains the possibility of the state of affairs which it thinks. What is thinkable is also possible.
 
-All of which is totally absurd, of course. What could be more real than the rock that I hold in my hand, or the bird that I see, or the music that I hear, or the cool water that I drink? To be sure, all of these realities are ephemeral and are governed by unchanging laws that can be known only through inference, as opposed to direct observation. So it can and should be maintained that some aspects of reality are to be known through thought. But that is not what Plato is saying: he is saying that nothing ephemeral is real and, therefore, that nothing that can be observed is real. Plato is not saying that the changeable and the observable are only part of the story; he is saying that they are none of the story. Which is obviously false.
+3.03 We cannot think anything unlogical, for otherwise we should have to think unlogically.
 
-What is this about? Why did such an otherwise reasonable philosopher have such extreme and implausible views? The reason is that Plato is presenting political beliefs as epistemological beliefs. Plato is deeply afraid of political change. He wants Athens to stay the way it is. He does not want to lose his own power or status, let alone life or limb. Plato rightly believes social and political change to be a threat.
+3.031 It used to be said that God could create everything, except what was contrary to the laws of logic. The truth is, we could not say of an "unlogical" world how it would look.
 
-So he spurns it, claiming that it is all 'unreal'-mere 'shadows.' In the Republic, Plato also links 'the Good' with 'the real': which makes no sense if taken literally, given that bedbugs and termites are as real as swans and elks, but which does make sense once it is seen that what Plato is talking about is not reality per se, but society. Obviously, reality comprises many bad things; rotten food is just as much a reality as fresh food; pain is just as real as pleasure. So the idea that bad things are 'unreal' is a non-starter.
+3.032 To present in language anything which "contradicts logic" is as impossible as in geometry to present by its co-ordinates a figure which contradicts the laws of space; or to give the co-ordinates of a point which does not exist.
 
-But Plato is really speaking in code, and what he is saying makes perfect sense when decoded. The 'good'--i.e. the 'real', as Plato puts it--is what conduces to social stability; and 'the bad'---i.e. the 'mere shadows', in Plato's cave-allegory--are what threaten social stability. And a 'just' society is one in which the galley slaves labor away in their dungeon, where they belong, and the aristocrats sit on the deck of the ship and enjoy the view.`
+3.1 In the proposition the thought is expressed perceptibly through the senses.
+
+3.11 We use the sensibly perceptible sign (sound or written sign, etc.) of the proposition as a projection of the possible state of affairs. The method of projection is the thinking of the sense of the proposition.`
     },
     {
-      id: "philosophy-as-psychopathology",
-      title: "Philosophy as Psychopathology",
-      content: `PHILOSOPHY AS PSYCHOPATHOLOGY 
+      id: "proposition-4", 
+      title: "4. Propositions as Pictures of Reality",
+      content: `4 The thought is the significant proposition.
 
-Philosophy is often a symptom of mental illness rather than a genuine search for truth. The majority of philosophical problems arise not from genuine intellectual puzzles about the nature of reality, but from psychological disturbances that manifest themselves as intellectual confusion.
+4.001 The totality of propositions is the language.
 
-Consider the history of philosophy. Most major philosophical positions can be traced back to the personal psychological issues of their proponents. Descartes' radical skepticism arose from his deep-seated anxiety about uncertainty and his compulsive need for absolute certainty. Kant's elaborate system-building reflected an obsessive-compulsive personality that could not tolerate loose ends or unresolved contradictions. Nietzsche's philosophy of power was clearly compensatory for his own feelings of powerlessness and social inadequacy.
+4.002 Man possesses the capacity of constructing languages, in which every sense can be expressed, without having an idea how and what each word means—just as one speaks without knowing how the single sounds are produced.
 
-The pattern is consistent: philosophers typically take their own psychological disorders and project them onto reality as if they were fundamental features of the universe. The anxious philosopher discovers that anxiety is the fundamental condition of human existence. The depressed philosopher concludes that life is meaningless. The narcissist develops theories about the primacy of the self or consciousness.
+4.003 Most propositions and questions that have been written about philosophical matters are not false but senseless. We cannot, therefore, answer questions of this kind at all, but only state their senselessness.
 
-This is not to say that all philosophical work is merely psychopathology. There are genuine intellectual problems that deserve serious attention. But the vast majority of what passes for deep philosophical insight is really just sophisticated rationalization of mental illness.
+4.01 The proposition is a picture of reality. The proposition is a model of the reality as we think it is.
 
-The solution is not to abandon philosophical thinking altogether, but to approach it with a healthy skepticism about our own motivations and a willingness to subject our deepest convictions to psychological as well as logical analysis. Only when we understand the psychological roots of our philosophical beliefs can we begin to separate genuine insight from mere symptom.
+4.011 At the first glance the proposition—say as it stands printed on paper—does not seem to be a picture of the reality of which it treats. But nor does the musical score appear at first sight to be a picture of a musical piece; nor does our phonetic spelling (letters) seem to be a picture of our spoken language.
 
-This perspective explains why philosophical progress is so rare and why philosophers tend to talk past each other. They are not really engaged in a common enterprise of truth-seeking, but rather in elaborate displays of their respective neuroses. The history of philosophy is largely the history of mental illness dressed up in sophisticated conceptual clothing.`
+4.1 The proposition shows its sense. The proposition shows how things stand, if it is true. And it says, that they do so stand.`
+    },
+    {
+      id: "proposition-5",
+      title: "5. Truth-Functions of Elementary Propositions", 
+      content: `5 Propositions are truth-functions of elementary propositions. (An elementary proposition is a truth-function of itself.)
+
+5.01 Elementary propositions are the truth-arguments of propositions.
+
+5.02 It is natural to confuse the arguments of functions with the indices of names. For I recognize the meaning from the argument just as much as from the index.
+
+5.1 Truth-functions can be ordered in series. That is the foundation of the theory of probability.
+
+5.11 If the truth-grounds which are common to a number of propositions are all also truth-grounds of some one proposition, then we say that the truth of this proposition follows from the truth of those propositions.
+
+5.12 In particular the truth of a proposition "p" follows from that of a proposition "q", if all the truth-grounds of the latter are truth-grounds of the former.
+
+5.13 That the truth of one proposition follows from the truth of other propositions, we perceive from the structure of the propositions.
+
+5.134 From an elementary proposition no other can be inferred.
+
+5.135 In no way can an inference be made from the existence of one state of affairs to the existence of another entirely different from it.`
+    },
+    {
+      id: "proposition-6",
+      title: "6. General Form of Truth-Functions",
+      content: `6 The general form of truth-function is: [p̄, ξ̄, N(ξ̄)]. This is the general form of proposition.
+
+6.001 This says nothing else than that every proposition is the result of successive applications of the operation N(ξ̄) to the elementary propositions.
+
+6.1 The propositions of logic are tautologies.
+
+6.11 The propositions of logic therefore say nothing. (They are the analytical propositions.)
+
+6.2 Mathematics is a logical method. The propositions of mathematics are equations, and therefore pseudo-propositions.
+
+6.21 A proposition of mathematics does not express a thought.
+
+6.3 Logical research means the investigation of all regularity. And outside logic all is accident.
+
+6.4 All propositions are of equal value.
+
+6.41 The sense of the world must lie outside the world. In the world everything is as it is and happens as it does happen. In it there is no value—and if there were, it would be of no value.
+
+6.42 Hence also there can be no ethical propositions. Propositions cannot express anything higher.
+
+6.421 It is clear that ethics cannot be expressed. Ethics are transcendental. (Ethics and aesthetics are one.)
+
+6.5 For an answer which cannot be expressed the question too cannot be expressed. The riddle does not exist.
+
+6.52 We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all. Of course there is then no question left, and just this is the answer.
+
+6.521 The solution of the problem of life is seen in the vanishing of this problem.
+
+6.522 There is indeed the inexpressible. This shows itself; it is the mystical.`
+    },
+    {
+      id: "proposition-7",
+      title: "7. Whereof One Cannot Speak",
+      content: `7 Whereof one cannot speak, thereof one must be silent.`
     }
   ]
 };
 
 export function getFullDocumentContent(): string {
-  return bookContent.sections.map(section => section.content).join('\n\n');
+  return bookContent.sections
+    .map(section => `${section.title}\n\n${section.content}`)
+    .join('\n\n');
 }
