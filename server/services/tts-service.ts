@@ -3,9 +3,11 @@ import { writeFile, mkdir } from "fs/promises";
 import { join } from "path";
 import { v4 as uuidv4 } from "uuid";
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
+function getOpenAIClient() {
+  return new OpenAI({
+    apiKey: process.env.OPENAI_API_KEY,
+  });
+}
 
 export interface TTSOptions {
   text: string;
@@ -24,7 +26,7 @@ export async function generateTTS(options: TTSOptions): Promise<string> {
   const textToSpeak = text.length > 4000 ? text.substring(0, 4000) + "..." : text;
 
   try {
-    const mp3 = await openai.audio.speech.create({
+    const mp3 = await getOpenAIClient().audio.speech.create({
       model: model,
       voice: voice as any,
       input: textToSpeak,
