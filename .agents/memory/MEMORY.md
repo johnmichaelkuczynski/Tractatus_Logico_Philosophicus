@@ -1,0 +1,1 @@
+- [Workflow restart EADDRINUSE](workflow-restart-eaddrinuse.md) — if restart_workflow reports failure but a stale process still holds the port, retry restart_workflow again rather than manually pkill'ing (which can kill the workflow shell itself).
